@@ -1,0 +1,21 @@
+# Python
+backend/.venv/
+**/__pycache__/
+**/*.pyc
+**/*.db
+backend/energy_profiling_raw.csv
+backend/energy_profiling_processed.csv
+backend/output_plots/
+backend/static/uploads/
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/build/
+frontend/.env*
+frontend/*.tsbuildinfo
+
+# General
+.DS_Store
+*.pem
